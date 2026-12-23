@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\CSharpAdvancedExercises.csproj": {}
+    "D:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\CSharpAdvancedExercises.csproj": {}
   },
   "projects": {
-    "d:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\CSharpAdvancedExercises.csproj": {
+    "D:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\CSharpAdvancedExercises.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\CSharpAdvancedExercises.csproj",
+        "projectUniqueName": "D:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\CSharpAdvancedExercises.csproj",
         "projectName": "CSharpAdvancedExercises",
-        "projectPath": "d:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\CSharpAdvancedExercises.csproj",
+        "projectPath": "D:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\CSharpAdvancedExercises.csproj",
         "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-        "outputPath": "d:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\obj\\",
+        "outputPath": "D:\\Jagjeet_Chubb_Training\\Jagjeet_Chubb_Training\\23rd December\\CSharp Advanced Exercises\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config"
